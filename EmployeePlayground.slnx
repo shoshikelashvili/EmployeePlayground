@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeePlayground.csproj" />
+  <Project Path="EmployeePlayground.AppHost\EmployeePlayground.AppHost.csproj" />
+  <Project Path="EmployeePlayground.ServiceDefaults\EmployeePlayground.ServiceDefaults.csproj" />
+</Solution>
